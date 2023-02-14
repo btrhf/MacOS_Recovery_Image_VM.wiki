@@ -1,6 +1,3 @@
-#### How to enable the MacOS option in VMware
-***
-
 I assume you have already installed some version of VMware.
 
 1. Extract Unlocker By DrDonk into a folder and open it.
