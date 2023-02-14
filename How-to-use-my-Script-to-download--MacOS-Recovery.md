@@ -1,4 +1,4 @@
-#### Prerequisites
+## Prerequisites
 
 1. Download and install <a href="https://qemu.weilnetz.de/w64/" target="_blank">QEMU</a>.
 
@@ -22,8 +22,7 @@
 
 [![p3.png](https://i.postimg.cc/vZrxyYbW/p3.png)](https://postimg.cc/MnGpb8cT)
 
-#### How to use my Script
-***
+## How to use my Script
 
 1. Run the Batch file **GetRecovery.bat**.
 
