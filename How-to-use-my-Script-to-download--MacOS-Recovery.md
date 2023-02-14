@@ -1,3 +1,30 @@
+#### Prerequisites
+
+1. Download and install <a href="https://qemu.weilnetz.de/w64/" target="_blank">QEMU</a>.
+
+2. Download and install <a href="https://www.python.org/downloads/" target="_blank">Python</a>.
+
+3. Download Latest version of <a href="https://github.com/acidanthera/OpenCorePkg/releases" target="_blank">OpenCorePkg by acidanthera</a> (Download Latest **OpenCore-x.x.x-RELEASE.zip** file).
+
+[![d1.png](https://i.postimg.cc/Y09zGcnX/d1.png)](https://postimg.cc/62kvgPNR)
+
+4. Download <a href="http://vu1tur.eu.org/tools/dmg2img-1.6.7-win32.zip" target="_blank">dmg2img</a>.
+
+5. Download Latest version of <a href="https://github.com/DrDonk/unlocker/releases" target="_blank">Unlocker By DrDonk</a> (Download Latest **unlockerxxx.zip** file).
+ 
+6. Create 3 named **dmg2img**, **OpenCore** and **unlocker** folders like so.
+
+[![p1.png](https://i.postimg.cc/zvg3P0Vz/p1.png)](https://postimg.cc/rRq8DG13)
+
+7. extract **OpenCorePkg**, **dmg2img** and **Unlocker** into newly created folders.
+
+8. Download my script from <a href="https://github.com/btrhf/MacOS_Recovery_Image_VM/archive/refs/geads/main.zip">Here</a> and extract it into the same folder. It should look something link this.
+
+[![p3.png](https://i.postimg.cc/vZrxyYbW/p3.png)](https://postimg.cc/MnGpb8cT)
+
+#### How to use my Script
+***
+
 1. Run the Batch file **GetRecovery.bat**.
 
 [![n1.png](https://i.postimg.cc/L64srth3/n1.png)](https://postimg.cc/dDXvCT2h)
