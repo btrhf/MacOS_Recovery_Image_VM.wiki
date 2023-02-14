@@ -1,6 +1,3 @@
-#### How to use
-***
-
 1. Run the Batch file **GetRecovery.bat**.
 
 [![n1.png](https://i.postimg.cc/L64srth3/n1.png)](https://postimg.cc/dDXvCT2h)
